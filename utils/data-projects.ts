@@ -3,7 +3,7 @@ export const projectGallery = [
     title: "E-BAYA Prototype",
     category: "Project Gallery",
     image: "/images/projects/E-BAYA Prototype.png",
-    link: "https://drive.google.com/drive/folders/1hIdZ-NPpjbG4KmEuqAbp6FLs1Iqujq1D?usp=drive_link",
+    link: "https://www.figma.com/proto/aIhMFeEfOE7RdyE8IUWlR3/E-Commerce-E-BAYA?node-id=2568-850&starting-point-node-id=2568%3A850&t=43raHzbeRFt2GL2d-1",
     description:
       "A clickable gallery entry showcasing the E-BAYA prototype with polished UI visuals.",
     detail:
@@ -14,7 +14,7 @@ export const projectGallery = [
     title: "Hero App",
     category: "Project Gallery",
     image: "/images/projects/Hero app.png",
-    link: "https://drive.google.com/drive/folders/1_4_Cdq_zIMXIAVhz60eNKlI53p13k4p8?usp=drive_link",
+    link: "https://github.com/Jaeger12/Hero-app",
     description:
       "A digital product showcase featuring a mobile-style hero app interface and interaction design.",
     detail:
@@ -25,7 +25,7 @@ export const projectGallery = [
     title: "Program Kasir Ola Ole",
     category: "Project Gallery",
     image: "/images/projects/Program Kasir Ola Ole.png",
-    link: "https://drive.google.com/drive/folders/1W-qYG_fscRzjAOqMjsbnlIBUa26qdPHz?usp=drive_link",
+    link: "https://github.com/Jaeger12/Project-UMKM-minuman-Ola-Ole.git",
     description:
       "A desktop cashier system interface gallery with clear information hierarchy and product layouts.",
     detail:
