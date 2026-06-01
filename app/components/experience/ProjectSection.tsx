@@ -385,6 +385,12 @@ export default function ProjectSection() {
             onClick={(event) => event.stopPropagation()}
           >
             <div className="relative min-h-[320px] overflow-hidden bg-[#111827] p-8 sm:p-10">
+              <Image
+                src={selectedProject.image}
+                alt={selectedProject.title}
+                fill
+                className="object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-br from-[#0c1722]/80 via-[#07111d]/80 to-[#0b131c]/80" />
               <div className="relative z-10 flex h-full flex-col items-center justify-center gap-4 text-center text-white">
                 <p className="text-sm uppercase tracking-[0.28em] text-[#4DA3FF]">
